@@ -1,0 +1,55 @@
+{
+  "n_total": 2051,
+  "n_positivas": 744,
+  "n_negativas": 1307,
+  "umbral": 0.255,
+  "device": "Tesla T4",
+  "matriz_confusion": {
+    "TP": 632,
+    "TN": 1174,
+    "FP": 133,
+    "FN": 112
+  },
+  "metricas": {
+    "sensibilidad": {
+      "valor": 0.8494623655913979,
+      "ic95": [
+        0.82197511410098,
+        0.8733594302271165
+      ]
+    },
+    "especificidad": {
+      "valor": 0.8982402448355011,
+      "ic95": [
+        0.8806650777687424,
+        0.9134813027821975
+      ]
+    },
+    "exactitud": {
+      "valor": 0.8805460750853242,
+      "ic95": [
+        0.8657938076789625,
+        0.8938755056385296
+      ]
+    }
+  },
+  "latencia_ms": {
+    "media": 8.362513718187083,
+    "ic95": [
+      8.275436388566767,
+      8.449591047807399
+    ],
+    "mediana": 8.71361200006504,
+    "desv_estandar": 2.0120549682250655,
+    "p95": 11.202917999980855,
+    "umbral_viabilidad_ms": 200,
+    "cumple": true,
+    "prueba_hipotesis_oe4": {
+      "h0": "mu >= 200 ms",
+      "h1": "mu < 200 ms",
+      "t_stat": -4313.436952258744,
+      "p_valor_una_cola": 0.0,
+      "decision": "Se rechaza H04 (se acepta H14)"
+    }
+  }
+}

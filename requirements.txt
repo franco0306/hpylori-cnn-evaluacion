@@ -1,0 +1,9 @@
+torch
+torchvision
+pillow
+numpy
+pandas
+scikit-learn
+statsmodels
+matplotlib
+opencv-python
