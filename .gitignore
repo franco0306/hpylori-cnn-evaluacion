@@ -227,3 +227,6 @@ __marimo__/
 *.zip
 __pycache__/
 .ipynb_checkpoints/
+# Tesis y temporales de Word (no publicar)
+*.docx
+~$*
